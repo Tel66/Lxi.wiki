@@ -1,0 +1,2 @@
+1. [hiddify官方软件] (https://github.com/hiddify/hiddify-next/releases/download/v1.1.1/Hiddify-MacOS-Installer.pkg)
+2. [hiddify官方软件] (https://github.com/hiddify/hiddify-next/releases/download/v1.1.1/Hiddify-MacOS.dmg)
